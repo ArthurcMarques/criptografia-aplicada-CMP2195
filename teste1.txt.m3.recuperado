@@ -1,0 +1,4 @@
+O Advanced Encryption Standard é um método de criptografia de dados, desenvolvido por dois criptógrafos belgas, Joan Daemen e Vincent Rijmen, no final dos anos 1990, o qual foi selecionado pelo NIST - National Institute of Standards and Technology, nos EUA, em 2001 para se tornar o padrão oficial de criptografia de dados. Isso ocorreu porque seu antecessor, o Data Encryption Standard (DES), ou Padrão de Criptografia de Dados, ficou desatualizado e vulnerável a ataques devido aos avanços tecnológicos.
+AA23456789ABCDEFAB0123456789FDC1
+
+BAD123456789FDC1F123456789ABCDEF
