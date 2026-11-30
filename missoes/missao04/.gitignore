@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.sig
+*.sha256
+*_priv.txt
+*_pub.txt
+assinatura_*.txt
+*.assinatura
+*.bak
